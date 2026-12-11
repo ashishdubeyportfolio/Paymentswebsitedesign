@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurant payments website redesign</title>
+<meta name="claude:search" content="A portfolio case study for a concept redesign of a restaurant payments company's website. It shows the guest journey, Payment Links, the merchant tools and the design system as full-page screens you can scroll inside browser frames. Purple and white, in the style of a Behance or Dribbble project page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120a1c);--soft:light-dark(#f5f1fa,#1d1329);--ink:light-dark(#16121c,#f3eefa);--mute:light-dark(#5d566a,#b7aec6);--line:light-dark(#e6deef,#33284a);--p:#7d00d4;--pl:light-dark(#7d00d4,#c58cff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.08;margin:0}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:var(--pl)}
+img{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--p);color:#fff;padding:56px 0 0}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:end}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tags span{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:14px}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{font-size:17px;opacity:.92;max-width:34em;margin:18px 0 28px}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:48px;font-size:14px}
+.meta b{display:block;font-size:16px}
+.shot{border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,.25);max-height:520px}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.meta{padding-bottom:8px}.shot{max-height:340px}}
+</style>
+<header class="hero" id="top">
+ <div class="w">
+  <div>
+   <div class="tags"><span>Concept redesign</span><span>Website</span><span>Figma</span></div>
+   <h1>Restaurant payments, end to end</h1>
+   <p>A redesign of a restaurant-payments company's marketing site. It covers the guest journey from QR scan to review, Payment Links for any business, and the merchant tools, all on one shared design system.</p>
+   <div class="meta">
+    <div><b>Scope</b>4 pages + design system</div>
+    <div><b>Format</b>Desktop, 1440 px</div>
+    <div><b>Tools</b>Figma, SVG, tokens</div>
+   </div>
+  </div>
+  <div class="shot"><img src="home.jpg" alt="Home page of the redesigned site" width="1440" height="4499"></div>
+ </div>
+</header>
+
+<style>
+.brief{padding:72px 0}
+.brief .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.brief h2{font-size:22px;margin-bottom:10px}
+.brief p{color:var(--mute);margin:0}
+.brief ul{margin:0;padding-left:18px;color:var(--mute)}
+@media(max-width:820px){.brief .w{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;margin-top:8px;grid-column:1/-1}
+</style>
+<section class="brief">
+ <div class="w">
+  <div><h2>The brief</h2><p>Make one site explain three products (pay-at-table, Payment Links and a POS terminal) to restaurant owners, with each page leading to a demo request.</p></div>
+  <div><h2>What I did</h2><ul><li>Mapped the guest journey into four steps: scan, order, pay, tip and review</li><li>Rebuilt every page as layered, named Figma frames with live text</li><li>Pulled colours, type and components into a token-based design system</li></ul></div>
+  <div><h2>Outcome</h2><p>A Figma kit that's ready to hand off: 4 full pages broken into 17 sections, reusable components, and tokens in Tokens Studio format.</p></div>
+  <p class="note">Concept work for my portfolio, not affiliated with any company. The brand is renamed. Figures shown inside the designs are placeholder copy, not results.</p>
+ </div>
+</section>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+.nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:99px;font-size:15px;font-weight:500}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);outline:none}
+@media(max-width:900px){.nav{position:static}}
+.screens{background:var(--soft);padding:56px 0 80px}
+.scr{margin-bottom:64px;scroll-margin-top:72px}
+.scr h3{font-size:clamp(24px,3vw,32px)}
+.scr .d{color:var(--mute);margin:8px 0 18px;max-width:60ch}
+.frame{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(60,0,110,.08)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.bar span{margin-left:10px;font-size:13px;color:var(--mute);flex:1}
+.bar button{font:inherit;font-size:14px;font-weight:600;color:var(--pl);background:none;border:1px solid var(--line);border-radius:99px;padding:8px 16px;min-height:40px;cursor:pointer}
+.bar button:focus-visible{outline:2px solid var(--p)}
+.view{max-height:680px;overflow-y:auto}
+.frame.open .view{max-height:none}
+</style>
+<nav class="nav" aria-label="Screens"><div class="w" id="nav"></div></nav>
+<section class="screens"><div class="w" id="screens"></div></section>
+
+<style>
+footer{background:#16121c;color:#efe9f7;padding:40px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer a{color:#c58cff}
+</style>
+<footer><div class="w"><span>Concept redesign · Website</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const S=[
+ ['overview','Design overview','One sheet that shows the guest journey, Payment Links and merchant tools at a glance.','overview.jpg',2346],
+ ['home','Home','A hero built around the guest moment, product cards for each solution, a benefits grid, and a demo form at the end.','home.jpg',4499],
+ ['payment-links','Payment Links','Create, share, pay: the three-step flow, the business types it suits, and the payment methods it accepts.','payment-links.jpg',4352],
+ ['smart-terminal','Smart Terminal','A POS-connected handheld, presented around staff time saved and tips earned.','smart-terminal.jpg',3043],
+ ['digital-menu','Digital Menu','Scan, browse, enjoy for guests, plus a menu dashboard for real-time edits.','digital-menu.jpg',2468],
+ ['design-system','Design system','Colour, type scale, buttons, tags, stamps and 36 icons, exported as tokens.','design-system.jpg',1872]
+];
+document.getElementById('nav').innerHTML=S.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+document.getElementById('screens').innerHTML=S.map(s=>`<article class="scr" id="${s[0]}"><h3>${s[1]}</h3><p class="d">${s[2]}</p><div class="frame"><div class="bar"><i></i><i></i><i></i><span>${s[1]} · 1440 px</span>${s[4]>900?'<button type="button" aria-expanded="false">Show full page</button>':''}</div><div class="view"><img loading="lazy" src="${s[3]}" alt="${s[1]} screen" width="1440" height="${s[4]}"></div></div></article>`).join('');
+document.getElementById('screens').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.closest('.frame');const o=f.classList.toggle('open');b.textContent=o?'Collapse':'Show full page';b.setAttribute('aria-expanded',o);if(!o)f.scrollIntoView({block:'start'})});
+}
+</script>
+</body>
+</html>
